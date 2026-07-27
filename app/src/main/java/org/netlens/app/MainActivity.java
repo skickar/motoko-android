@@ -4764,8 +4764,8 @@ public class MainActivity extends Activity {
                 paint.setTextSize(dp(8));
                 paint.setColor(groupStart ? Color.rgb(176, 196, 210) : Color.rgb(128, 150, 166));
                 String detail = groupStart
-                        ? "AP group  " + groupLinkCount(station.bssid) + " links / " +
-                        groupDataTotal(station.bssid) + " frames"
+                        ? "same AP  " + groupLinkCount(station.bssid) + " stations / " +
+                        groupDataTotal(station.bssid) + " data frames"
                         : vendor == null
                         ? "unresolved station  " + station.mac
                         : vendor + "  AP " + fallback(station.bssid, "unknown BSSID");
@@ -4863,7 +4863,7 @@ public class MainActivity extends Activity {
             label(canvas, title, x + dp(8), y + dp(15), Color.rgb(174, 118, 255));
             paint.setTextSize(dp(9));
             paint.setColor(Color.rgb(118, 142, 160));
-            canvas.drawText("AP / CLIENT GROUP", x + dp(8), y + dp(30), paint);
+            canvas.drawText("AP WITH STATIONS", x + dp(8), y + dp(30), paint);
             canvas.drawText("STA", x + w - dp(108), y + dp(30), paint);
             canvas.drawText("DATA", x + w - dp(58), y + dp(30), paint);
             int rowY = y + dp(46);
